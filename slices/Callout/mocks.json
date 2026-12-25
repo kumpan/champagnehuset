@@ -281,7 +281,29 @@
                   "alt": "guard",
                   "credits": null,
                   "__TYPE__": "ImageContent",
-                  "thumbnails": {}
+                  "thumbnails": {
+                    "horizontal": {
+                      "origin": {
+                        "id": "main",
+                        "url": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6",
+                        "width": 3212,
+                        "height": 3880
+                      },
+                      "url": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?rect=151%2C0%2C2910%2C3880&w=1440&h=1920",
+                      "width": 1440,
+                      "height": 1920,
+                      "edit": {
+                        "zoom": 1,
+                        "crop": {
+                          "x": 151,
+                          "y": 0
+                        },
+                        "background": "transparent"
+                      },
+                      "alt": "guard",
+                      "credits": null
+                    }
+                  }
                 }
               ]
             ]

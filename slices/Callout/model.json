@@ -590,7 +590,13 @@
                 "type": "Image",
                 "config": {
                   "label": "Image",
-                  "thumbnails": [],
+                  "thumbnails": [
+                    {
+                      "name": "horizontal",
+                      "width": 1440,
+                      "height": 1920
+                    }
+                  ],
                   "constraint": {
                     "width": 1440,
                     "height": 1440

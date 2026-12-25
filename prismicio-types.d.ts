@@ -3081,7 +3081,7 @@ export interface CalloutSliceBackdropPrimaryMediaItem {
    * - **API ID Path**: callout.backdrop.primary.media[].image
    * - **Documentation**: https://prismic.io/docs/fields/image
    */
-  image: prismic.ImageField<never>;
+  image: prismic.ImageField<"horizontal">;
 
   /**
    * Video field in *Callout → Backdrop → Primary → Media*
